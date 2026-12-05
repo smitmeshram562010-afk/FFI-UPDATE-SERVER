@@ -1,0 +1,20 @@
+{
+  "game": "FFI TOURNAMENT & COLLECTION VS",
+  "version": "1.0.0",
+  "minimum_version": "1.0.0",
+  "release_date": "2026-12-05",
+  "update_available": false,
+  "apk": {
+    "version": "1.0.0",
+    "url": "",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  "game_data": {
+    "version": "1.0.0",
+    "url": "",
+    "size_bytes": 0,
+    "sha256": ""
+  },
+  "release_notes": "Initial FFI release."
+}
