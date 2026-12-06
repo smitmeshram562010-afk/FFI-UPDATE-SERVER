@@ -1,7 +1,28 @@
 {
   "resources": [
-    {"url":"https://smitmeshram562010-afk.github.io/FFI-UPDATE-SERVER/game-assets/FFI%20OPENING%20ANIMATION.mp4","size_bytes":1437991},
-    {"url":"https://smitmeshram562010-afk.github.io/FFI-UPDATE-SERVER/game-assets/FFI%20OPENING%20ANIMATION%20IDLE.mp4","size_bytes":2667462},
-    {"url":"https://smitmeshram562010-afk.github.io/FFI-UPDATE-SERVER/game-assets/FFI%20LOGIN%20BUTTON.png","size_bytes":3283848}
+    {
+      "url": "https://smitmeshram562010-afk.github.io/FFI-UPDATE-SERVER/game-assets/FFI%20OPENING%20ANIMATION.mp4",
+      "size_bytes": 1437991
+    },
+    {
+      "url": "https://smitmeshram562010-afk.github.io/FFI-UPDATE-SERVER/game-assets/FFI%20OPENING%20ANIMATION%20IDLE.mp4",
+      "size_bytes": 2667462
+    },
+    {
+      "url": "https://smitmeshram562010-afk.github.io/FFI-UPDATE-SERVER/game-assets/FFI%20LOGIN%20BUTTON.png",
+      "size_bytes": 3283848
+    },
+    {
+      "url": "https://smitmeshram562010-afk.github.io/FFI-UPDATE-SERVER/game-assets/SMP%20STUDIO.png",
+      "size_bytes": 409434
+    },
+    {
+      "url": "https://smitmeshram562010-afk.github.io/FFI-UPDATE-SERVER/game-assets/FFI%20LOADING%20PAGE%20ARTWORK.webp",
+      "size_bytes": 136574
+    },
+    {
+      "url": "https://smitmeshram562010-afk.github.io/FFI-UPDATE-SERVER/game-assets/NET%20ISSUE.png",
+      "size_bytes": 335838
+    }
   ]
 }
